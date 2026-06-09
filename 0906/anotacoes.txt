@@ -1,0 +1,17 @@
+() =>{}
+
+função de seta
+
+const dobrarNumero2 = num => {num * 2}
+
+parametro e argumentação é setinha(=)
+
+const somar = (a,b) => a+b
+tem parenteses pq sao 2 parametros(a e b)
+
+
+pessoa = {
+    nome : "Pietro",
+    idade : 17
+}
+pessoa.nome
